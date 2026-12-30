@@ -14,6 +14,7 @@
 
 - **[GymOS](https://gymos.it)** — Complete gym management: memberships, subscriptions, payments and member relationships in one system.
 - **[NightFlow AI](https://nightflow.tensory.it/)** — Operations for nightlife venues: events, bookings, tables, promoter lists and revenue under control.
+- **[Cashora](https://cashora.app)** — Cashless payments for trade shows and events: NFC wristbands, tills that stay fully operational offline, and real-time sales tracking.
 - **[sshare](https://sshare.tensory.it)** — Share files and folders with a single link: pick an expiry, add a password if needed, no sign-up.
 
 ## How we work
